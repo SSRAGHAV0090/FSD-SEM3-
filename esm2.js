@@ -1,3 +1,3 @@
-import calculate_area_rec from './esm2.js';
-
-console.log(calculate_area_rec(5,6));
+import calculateArea, { calculatePerimeter } from "./esm.js";  // yha import keyword use kiya h taaki ye function dusre file me import ho sake
+console.log(calculateArea(3));
+console.log(calculatePerimeter(3));

@@ -1,6 +1,6 @@
-export default function calculate_area_rec(h,w) {
-    return h * w;
+export default  function calculateArea(radius=1) {  // yha export keyword use kiya h taaki ye function dusre file me import ho sake 
+    return 3.14*radius*radius;  // or ek ko default kr dege kisi ko
 }
-function calculate_area_circle(radius) {
-    return 3.14*radius*radius
+export function calculatePerimeter(radius) {
+    return 2*3.14*radius;
 }
